@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowBeauty | Katalog Skincare & Kecantikan</title>
+<meta name="description" content="Katalog produk skincare dan kecantikan dengan harga, deskripsi, dan rating.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="nav"><a class="logo" href="index.html"><i></i>GlowBeauty</a><nav class="links"><a class="link" href="#pilihan">Pilihan terbaik</a><a class="link" href="#katalog">Katalog</a><a class="link" href="#tentang">Tentang</a></nav></header>
+  <section class="hero">
+    <h1>Kulit sehat, wajah bercahaya.</h1>
+    <p>Temukan skincare dan produk kecantikan pilihan, lengkap dengan harga, deskripsi, dan rating dari pembeli.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="Cari serum, sunscreen, niacinamide..." aria-label="Cari produk" autocomplete="off">
+      <button type="submit">Cari</button>
+    </form>
+    <p class="stats" id="stats" aria-live="polite">Memuat produk...</p>
+  </section>
+  <section class="benefits">
+    <div><b>Rating nyata</b><span>Setiap produk dilengkapi skor rating dari pembeli.</span></div>
+    <div><b>Harga dalam Rupiah</b><span>Harga langsung dikonversi, mudah dibandingkan.</span></div>
+    <div><b>Panduan pemakaian</b><span>Manfaat dan cara pakai di tiap halaman detail.</span></div>
+  </section>
+  <section id="pilihan"><h2 class="section-title">Pilihan terbaik</h2><div class="grid" id="topGrid" style="padding-bottom:40px"></div></section>
+  <main id="katalog">
+    <h2 class="section-title">Semua produk</h2>
+    <div class="toolbar">
+      <div class="chips" id="chips">
+        <button class="chip" data-cat="all" aria-pressed="true">Semua</button>
+        <button class="chip" data-cat="skin-care" aria-pressed="false">Skincare</button>
+        <button class="chip" data-cat="beauty" aria-pressed="false">Kecantikan</button>
+      </div>
+      <label>
+        <span class="sr" hidden>Urutkan</span>
+        <select class="sort" id="sort" aria-label="Urutkan produk">
+          <option value="default">Urutan awal</option>
+          <option value="rating">Rating tertinggi</option>
+          <option value="price-asc">Harga termurah</option>
+          <option value="price-desc">Harga termahal</option>
+          <option value="name">Nama A–Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid" style="padding-bottom:20px"></div>
+    <div style="text-align:center;padding-bottom:70px"><button class="btn" id="more" hidden>Muat lebih banyak</button></div>
+  </main>
+  <section id="tentang" class="about">
+    <h2 class="section-title">Tentang GlowBeauty</h2>
+    <p>GlowBeauty adalah katalog produk skincare dan kecantikan untuk membantu kamu membandingkan harga, membaca deskripsi, dan melihat rating sebelum memilih produk. Data produk diambil langsung dari Web API (DummyJSON dan Makeup API) serta koleksi skincare pilihan kami.</p>
+    <h3>Tips memilih produk</h3>
+    <ul class="list"><li>Kenali jenis kulitmu: kering, berminyak, atau sensitif.</li><li>Lihat rating dan bacaan deskripsi sebelum membeli.</li><li>Lakukan uji tempel sebelum memakai produk baru.</li><li>Selalu gunakan sunscreen di pagi hari.</li></ul>
+  </section>
+</div>
+<footer>© 2026 GlowBeauty. Data produk dari DummyJSON API & Makeup API.</footer>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
